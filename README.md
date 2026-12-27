@@ -8,9 +8,9 @@ I’m a first-year Computer Science & Engineering (Core) student at Shiv Nadar U
 
 | Project | What I built | Try it |
 | :--- | :--- | :--- |
-| **[Smart PDF Analyser](https://github.com/Jas-sre/smart-pdf-analyser)** | Solo CS50P project. PDF statistics, BM25 search and TF-IDF keyword extraction in Python and Streamlit. | [Live demo ↗](https://smart-pdf-analyser.streamlit.app/) |
-| **[BillShield](https://github.com/Jas-sre/BillShield)** | Team fintech hackathon prototype for recurring-payment planning and simulated cash-flow forecasts. I worked on the website design. | [Live demo ↗](https://jas-sre.github.io/BillShield/) |
-| **[Portfolio](https://github.com/Jas-sre/Jaswant)** | Interactive developer portfolio using vanilla JavaScript and Three.js. | [Explore ↗](https://jaswant-sreram-p.vercel.app/) |
+| **[Smart PDF Analyser](https://github.com/Jas-sre/smart-pdf-analyser)** | Solo CS50P project. PDF statistics, BM25 search and TF-IDF keyword extraction in Python and Streamlit. | [Live demo](https://smart-pdf-analyser.streamlit.app/) |
+| **[BillShield](https://github.com/Jas-sre/BillShield)** | Team fintech hackathon prototype for recurring-payment planning and simulated cash-flow forecasts. I worked on the website design. | [Live demo](https://jas-sre.github.io/BillShield/) |
+| **[Portfolio](https://github.com/Jas-sre/Jaswant)** | Interactive developer portfolio using vanilla JavaScript and Three.js. | [Explore](https://jaswant-sreram-p.vercel.app/) |
 
 ## Tools I work with
 
