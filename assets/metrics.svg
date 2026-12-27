@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="302" viewBox="0 0 900 302" role="img" aria-labelledby="title desc">
+<title id="title">Jaswant Sreram — Public project metrics</title>
+<desc id="desc">Active original public repo count, total stars across those repos, and primary languages of selected public projects. No private activity is included.</desc>
+<rect x="1" y="1" width="898" height="300" rx="18" fill="#151c1d" stroke="#a5d3af" stroke-opacity=".35"/>
+<g font-family="system-ui, Arial, sans-serif">
+<text x="28" y="38" font-size="16" font-weight="700" fill="#a5d3af">PUBLIC PROJECT METRICS</text>
+<text x="28" y="85" font-size="42" font-weight="700" fill="#f9f7ee">3</text>
+<text x="28" y="110" font-size="16" font-weight="400" fill="#a5d3af">Active original public repositories</text>
+<text x="520" y="85" font-size="42" font-weight="700" fill="#f9f7ee">2</text>
+<text x="520" y="110" font-size="16" font-weight="400" fill="#a5d3af">Stars across those repositories</text>
+<path d="M28 131 H872" stroke="#a5d3af" stroke-opacity=".28"/>
+<text x="28" y="159" font-size="18" font-weight="600" fill="#f9f7ee">Smart PDF Analyser</text>
+<text x="310" y="159" font-size="16" font-weight="400" fill="#a5d3af">Solo project</text>
+<text x="680" y="159" font-size="16" font-weight="400" fill="#f9f7ee">Python</text>
+<text x="28" y="199" font-size="18" font-weight="600" fill="#f9f7ee">BillShield</text>
+<text x="310" y="199" font-size="16" font-weight="400" fill="#a5d3af">Team project</text>
+<text x="680" y="199" font-size="16" font-weight="400" fill="#f9f7ee">TypeScript</text>
+<text x="28" y="239" font-size="18" font-weight="600" fill="#f9f7ee">Interactive portfolio</text>
+<text x="310" y="239" font-size="16" font-weight="400" fill="#a5d3af">Personal website</text>
+<text x="680" y="239" font-size="16" font-weight="400" fill="#f9f7ee">JavaScript</text>
+<text x="28" y="286" font-size="13" font-weight="400" fill="#a5d3af">Public GitHub API · repository language, not proficiency · automatic refresh</text>
+</g></svg>
