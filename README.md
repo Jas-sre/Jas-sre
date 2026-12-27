@@ -16,6 +16,14 @@ I’m a first-year Computer Science & Engineering (Core) student at Shiv Nadar U
 
 ![Python | C | MySQL | Git | Linux | HTML and CSS](./assets/tech-stack.svg)
 
+## Public project metrics
+
+![Public GitHub metrics: active original repositories, stars and selected project languages](./assets/metrics.svg)
+
+[![Refresh public metrics](https://github.com/Jas-sre/Jas-sre/actions/workflows/profile-metrics.yml/badge.svg)](https://github.com/Jas-sre/Jas-sre/actions/workflows/profile-metrics.yml)
+
+<sub>Automatically refreshed weekly using the public GitHub API. No personal access token or private activity required.</sub>
+
 ## Contributions
 
 - **[StraightMoney — merged PR #6](https://github.com/abhinavganesh09/StraightMoney/pull/6):** Contributed to a team PayPal Sandbox fundraising prototype by improving payout-retry handling and adding regression tests for uncertain transfers and missing payment configuration.
